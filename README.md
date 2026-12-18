@@ -1,2 +1,10 @@
 # The-obmin-triange
-made for the advent day 3 challenge 
+made for the advent day 3 challenge. Ive spread all the parts around a bit as to make it easier to set out the wires. also more wire looks cool. The triangle was inspired by my geo class back in freshman year, def hard times for me and my group, so i though it be cool to show one of them on the board. this is my first ever board design i have little knowledge of what i was doin lel.
+
+
+BOM:
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Exclude from Simulation","Exclude from Position Files","Footprint","Datasheet"
+"C1","1","220n","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0603_1608Metric",""
+"D1","1","LED","","","","","${EXCLUDE_FROM_POS_FILES}","LED_SMD:LED_0805_2012Metric",""
+"R1","1","47","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric",""
+"U1","1","NT3H2111W0FHKH","","","","","${EXCLUDE_FROM_POS_FILES}","NFC:NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm","https://www.nxp.com/docs/en/data-sheet/NT3H2111_2211.pdf"
