@@ -8,3 +8,9 @@ BOM:
 "D1","1","LED","","","","","${EXCLUDE_FROM_POS_FILES}","LED_SMD:LED_0805_2012Metric",""
 "R1","1","47","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric",""
 "U1","1","NT3H2111W0FHKH","","","","","${EXCLUDE_FROM_POS_FILES}","NFC:NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm","https://www.nxp.com/docs/en/data-sheet/NT3H2111_2211.pdf"
+
+
+
+
+<img width="108" height="91" alt="triangleeee222" src="https://github.com/user-attachments/assets/c7698f25-de26-48df-a8cc-9a8c416f4d2b" />
+<img width="652" height="468" alt="triangleee" src="https://github.com/user-attachments/assets/6c1ece4e-8167-44da-86f5-d3db3956d7bd" />
